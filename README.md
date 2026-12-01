@@ -211,7 +211,6 @@ Useful targets:
 
 - `make fmt`
 - `make lint`
-- `make test`
 - `make check`
 - `make build-all`
 - `make release-check`

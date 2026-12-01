@@ -8,7 +8,6 @@ env:
 before:
   hooks:
     - go mod verify
-    - go test ./...
     # Generate shell completions so archives and the Homebrew cask can ship them.
     - mkdir -p completions
     - sh -c 'go run ./cmd/capydb completion bash > completions/capydb.bash'

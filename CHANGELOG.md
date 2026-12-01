@@ -8,6 +8,10 @@ Releases are cut with GoReleaser from a git tag; entries under **Unreleased** sh
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite, test tooling (`make test`, the GoReleaser test hook) and CI test and coverage jobs.
+
 ## [2.2.1] - 2026-11-20
 
 ### Changed

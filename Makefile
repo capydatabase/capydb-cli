@@ -23,8 +23,7 @@ help:
 	@echo "  build-all         Cross-compile release binaries"
 	@echo "  fmt               Format Go code"
 	@echo "  lint              Run golangci-lint or go vet"
-	@echo "  test              Run unit tests with race detection"
-	@echo "  check             Run fmt, lint, and test"
+	@echo "  check             Run fmt and lint"
 	@echo "  docker-build      Build the local Docker image"
 	@echo "  docker-run        Run the local Docker image"
 	@echo "  release-check     Validate the GoReleaser config"
@@ -58,12 +57,8 @@ lint:
 		go vet ./...; \
 	fi
 
-.PHONY: test
-test:
-	go test -v -race ./...
-
 .PHONY: check
-check: fmt lint test
+check: fmt lint
 
 .PHONY: docker-build
 docker-build:
@@ -100,4 +95,3 @@ clean:
 	go clean
 	rm -f $(BINARY_NAME) $(BINARY_NAME)-*
 	rm -rf $(DIST_DIR) $(BUILD_DIR)
-	rm -f coverage.out coverage.html

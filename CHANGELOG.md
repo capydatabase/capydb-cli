@@ -8,6 +8,10 @@ Releases are cut with GoReleaser from a git tag; entries under **Unreleased** sh
 
 ## [Unreleased]
 
+### Changed
+
+- Built with Go 1.27.5 (`go.mod`, `golang:1.27.5-alpine` build image); runtime image `alpine:3.25`; x/text 0.45.0.
+
 ### Removed
 
 - Automated test suite, test tooling (`make test`, the GoReleaser test hook) and CI test and coverage jobs.

@@ -10,8 +10,8 @@
 # ═════════════════════════════════════════════════════════════════════════════
 
 # ── build-time knobs (override with --build-arg) ─────────────────────────────
-ARG BUILD_IMAGE=golang:1.27.4-alpine
-ARG RUNTIME_IMAGE=alpine:3.24
+ARG BUILD_IMAGE=golang:1.27.5-alpine
+ARG RUNTIME_IMAGE=alpine:3.25
 
 ARG APP_UID=10001
 ARG APP_GID=10001

@@ -1,6 +1,6 @@
 module github.com/capydatabase/capydb-cli
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/capydatabase/capydbclient v1.16.0
@@ -17,5 +17,5 @@ require (
 	github.com/spf13/pflag v1.1.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )

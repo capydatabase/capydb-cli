@@ -8,6 +8,8 @@ Releases are cut with GoReleaser from a git tag; entries under **Unreleased** sh
 
 ## [Unreleased]
 
+## [2.2.2] - 2026-12-23
+
 ### Changed
 
 - `capydb projects always-on` and the notes after `capydb projects create` say that keeping a database awake needs the Ship or Business plan.

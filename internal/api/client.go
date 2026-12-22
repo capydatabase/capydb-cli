@@ -335,7 +335,8 @@ func (c *Client) UpdateProjectEnvironment(ctx context.Context, projectID, enviro
 
 // UpdateProjectAlwaysOn exempts a project from the scale-to-zero idle sweep
 // (or returns it to sleeping when idle). Production projects are always-on by
-// default; this is the dial for the exceptions in both directions.
+// default on the plans that include it (Ship and Business); this is the dial for
+// the exceptions in both directions.
 func (c *Client) UpdateProjectAlwaysOn(ctx context.Context, projectID string, alwaysOn bool) (Project, error) {
 	var response struct {
 		Project Project `json:"project"`

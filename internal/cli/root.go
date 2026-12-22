@@ -1251,7 +1251,8 @@ func printCreateNotes(cmd *cobra.Command, createdProject api.Project) {
 		_, _ = fmt.Fprintln(out, "- Stays awake: this project will not pause when idle (the default for production).")
 	} else {
 		_, _ = fmt.Fprintln(out, "- Pauses when idle and resumes on the next connection, which costs the first")
-		_, _ = fmt.Fprintln(out, "  caller a short wake. Turn it off with `capydb projects always-on on`.")
+		_, _ = fmt.Fprintln(out, "  caller a short wake. On the Ship and Business plans, `capydb projects always-on on`")
+		_, _ = fmt.Fprintln(out, "  keeps it awake.")
 	}
 	_, _ = fmt.Fprintln(out, "- `capydb advisor indexes` needs the pg_qualstats extension, and enabling it")
 	_, _ = fmt.Fprintln(out, "  RESTARTS the database. Do it now if you want it - on a cell carrying traffic")

@@ -10,6 +10,7 @@ Releases are cut with GoReleaser from a git tag; entries under **Unreleased** sh
 
 ### Changed
 
+- `capydb projects always-on` and the notes after `capydb projects create` say that keeping a database awake needs the Ship or Business plan.
 - Built with Go 1.27.5 (`go.mod`, `golang:1.27.5-alpine` build image); runtime image `alpine:3.25`; x/text 0.45.0.
 
 ### Removed

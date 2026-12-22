@@ -84,7 +84,7 @@ func (a *app) newProjectsCommand() *cobra.Command {
 	var alwaysOnProjectRef string
 	alwaysOnCommand := &cobra.Command{
 		Use:   "always-on <on|off>",
-		Short: "Keep the database awake instead of pausing it when idle",
+		Short: "Keep the database awake instead of pausing it when idle (Ship and Business plans)",
 		Args:  cobra.ExactArgs(1),
 		RunE: func(cmd *cobra.Command, args []string) error {
 			ctx := cmd.Context()

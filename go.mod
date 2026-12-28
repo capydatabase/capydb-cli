@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/capydatabase/capydbclient v1.16.0
 	github.com/capydatabase/capyrls v1.16.0
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.1
 	github.com/spf13/cobra v1.10.2
 )
 
